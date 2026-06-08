@@ -1,0 +1,30 @@
+2026-06-08 20:13:32  INFO      ==================================================
+2026-06-08 20:13:32  INFO      Job started
+2026-06-08 20:13:32  INFO      ==================================================
+2026-06-08 20:13:32  INFO      Loading config from: config.yaml
+2026-06-08 20:13:32  INFO      Config loaded — seed=42, window=5, version=v1
+2026-06-08 20:13:32  INFO      Loading dataset from: data.csv
+2026-06-08 20:13:32  ERROR     Job failed: Input file not found: data.csv
+2026-06-08 20:16:02  INFO      ==================================================
+2026-06-08 20:16:02  INFO      Job started
+2026-06-08 20:16:02  INFO      ==================================================
+2026-06-08 20:16:02  INFO      Loading config from: config.yaml
+2026-06-08 20:16:02  INFO      Config loaded — seed=42, window=5, version=v1
+2026-06-08 20:16:02  INFO      Loading dataset from: data.csv
+2026-06-08 20:16:02  ERROR     Job failed: Required column 'close' not found in dataset.
+2026-06-08 20:25:29  INFO      ==================================================
+2026-06-08 20:25:29  INFO      Job started
+2026-06-08 20:25:29  INFO      ==================================================
+2026-06-08 20:25:29  INFO      Loading config from: config.yaml
+2026-06-08 20:25:29  INFO      Config loaded — seed=42, window=5, version=v1
+2026-06-08 20:25:29  INFO      Loading dataset from: data_fixed.csv
+2026-06-08 20:25:29  INFO      Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-06-08 20:25:29  INFO      Random seed set: 42
+2026-06-08 20:25:29  INFO      Computing rolling mean with window=5...
+2026-06-08 20:25:29  INFO      Rows after excluding NaN rolling mean (first 4 rows): 9996
+2026-06-08 20:25:29  INFO      Generating binary signal (1 if close > rolling_mean, else 0)...
+2026-06-08 20:25:29  INFO      Rows processed : 9996
+2026-06-08 20:25:29  INFO      Signal rate    : 0.4991
+2026-06-08 20:25:29  INFO      Latency        : 47 ms
+2026-06-08 20:25:29  INFO      Job completed successfully.
+2026-06-08 20:25:29  INFO      ==================================================
